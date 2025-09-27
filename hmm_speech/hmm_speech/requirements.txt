@@ -1,0 +1,29 @@
+# Core scientific computing libraries
+numpy>=1.21.0
+scipy>=1.7.0
+matplotlib>=3.5.0
+
+# Audio processing libraries
+librosa>=0.9.0
+soundfile>=0.10.0
+
+# Additional dependencies for librosa
+numba>=0.56.0
+resampy>=0.2.2
+audioread>=2.1.9
+
+# Optional: For better performance with audio processing
+ffmpeg-python>=0.2.0
+
+# Optional: For Jupyter notebook support (if running in notebooks)
+jupyter>=1.0.0
+ipython>=7.0.0
+
+# Optional: For enhanced plotting
+seaborn>=0.11.0
+
+# Optional: For progress bars during training
+tqdm>=4.62.0
+
+# Optional: For saving/loading trained models
+pickle-mixin>=1.0.2
